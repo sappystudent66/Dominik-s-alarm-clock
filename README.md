@@ -24,15 +24,27 @@ these images are of the pcb and cad model,
 https://cad.onshape.com/documents/b627203890c672da58fb6a79/w/9f291f8354546303301f41af/e/e89a59869681492742769e1c?renderMode=0&uiState=6b3682dcf0835be8cf267d54
 
 ## BOM
-1x Seeed XIAO ESP32C3
-4x MX-Style Keyboard Switches
-4x DSA Keycaps
-12x Through-Hole 1N4148 Diodes
-1x 2.25in TFT Screen
-1x 3.3V Piezo Buzzer
-1x 2.54mm 8 Pin Male Header (For connecting your screen)
-8x 20cm Female-Female Jumper Wires (For connecting your screen off of the PCB)
-8x M3x5x4 Heatset Inserts
-4x M3x8mm Screws
-4x M3x16mm Screws
-GRAND TOTAL: €26.00
+
+  1x Seeed XIAO ESP32C3
+  
+  4x MX-Style Keyboard Switches
+  
+  4x DSA Keycaps
+  
+  12x Through-Hole 1N4148 Diodes
+  
+  1x 2.25in TFT Screen
+  
+  1x 3.3V Piezo Buzzer
+  
+  1x 2.54mm 8 Pin Male Header (For connecting your screen)
+  
+  8x 20cm Female-Female Jumper Wires (For connecting your screen off of the PCB)
+  
+  8x M3x5x4 Heatset Inserts
+  
+  4x M3x8mm Screws
+  
+  4x M3x16mm Screws
+  
+  GRAND TOTAL: €26.00
