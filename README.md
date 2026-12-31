@@ -20,7 +20,7 @@ these images are of the pcb and cad model,
 
 <img width="359" height="182" alt="Screenshot 2026-12-31 171801" src="https://github.com/user-attachments/assets/fc6892d8-16a3-47b2-829a-4bc243a127dd" />
 
-## Oneshape link
+## Oneshap link
 https://cad.onshape.com/documents/b627203890c672da58fb6a79/w/9f291f8354546303301f41af/e/e89a59869681492742769e1c?renderMode=0&uiState=6b3682dcf0835be8cf267d54
 
 ## BOM
